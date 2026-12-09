@@ -1,0 +1,196 @@
+.asset-regular {
+  font-family: "Asset", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+.abril-fatface-regular {
+  font-family: "Abril Fatface", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+h1 {
+     font-family: "Abril Fatface", serif;
+     display: flex;
+     align-items: center;
+     justify-content: center;
+
+}
+.roboto-regular {
+  font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-variation-settings: "wdth" 100;
+}
+p,.p{
+     font-family: "Roboto", sans-serif;
+     font-size: 18px;
+     display: flex;
+     align-items: center;
+     justify-content: center;
+     padding: 0px 230px;
+     gap: 0px;
+}
+.p{
+  font-size: 25px;
+   font-family: "Abril Fatface", serif;
+  padding: 20px;
+}
+.material-symbols-outlined {
+  font-family: 'Material Symbols Outlined';
+  font-weight: normal;
+  font-style: normal;
+  font-size: 24px;
+  line-height: 1;
+  font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+}
+body{
+  margin: 0;
+  background-color: #fff;
+  background-image: url("fundo-futurista-2-aurora-1920x1080.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  min-height: 100vh;
+}
+
+.inicio{
+  background-color: rgb(37, 37, 37);
+  border-radius: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 8px 12px;
+}
+.icone-inicio {
+  display: inline-flex;
+  color: #ffffff;
+  text-decoration: none;
+}
+.contatos {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.contato {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  min-width: 46px;
+  color: #ccc;
+  font-size: 12px;
+}
+.div{
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  min-width: 46px;
+  color: #ccc;
+  font-size: 12px;
+}
+.tel,.gmail{
+  color: white;
+}
+.Nome{
+  padding: 300px 300px;
+  
+}
+.Davi{
+  font-size: 55px;
+}
+.tecnologias {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 16px;
+  width: 100%;
+  padding: 16px 12px;
+}
+.tecnologia {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  min-width: 84px;
+  padding: 12px;
+  border-radius: 12px;
+  background: #001D39;
+  color: #fff;
+  font-size: 14px;
+}
+.tecnologia img {
+  display: block;
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+}
+.pp{
+   font-family: "Abril Fatface", serif;
+   display: flex;
+   align-items: center;
+  /* background-color: black; */
+   justify-content: center;
+   padding: 20px;
+}
+.projeto1{
+display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  min-width: 84px;
+  padding: 12px;
+  border-radius: 12px;
+  background: rgba(37, 37, 37, 0.9);
+  color: #fff;
+  font-size: 14px;
+}
+
+.projetos {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  min-width: 84px;
+  padding: 12px 2px;
+  border-radius: 12px;
+  background: rgba(37, 37, 37, 0.9);
+  color: #fff;
+  font-size: 14px;
+}
+.projeto1 h2 {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 400;
+  font-family: inherit;
+}
+.certificado {
+  min-height: 64px;
+  position: relative;
+  background-color: #001D39;
+  justify-content: center;
+  
+}
+.img {
+  display: flex;
+  padding: 10px 10px;
+  position: absolute;
+  display: none;
+  width: 101px;
+  height: 110px;
+}
+
+/* Aumente o width abaixo para ampliar a foto do certificado. */
+.tecnologia.certificado img.img {
+  width: 500px;
+  height: auto;
+  position: absolute;
+  display: none;border-radius: 15px;
+}
