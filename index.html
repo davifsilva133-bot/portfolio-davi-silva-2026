@@ -1,82 +1,64 @@
 <!DOCTYPE html>
-<html lang="pt">
-
+<html lang="en">
 <head>
-
     <meta charset="UTF-8">
     <link rel="stylesheet" href="style.css">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Asset&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&amp;icon_names=call,home,mail&amp;display=block">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link
+  href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+  rel="stylesheet">
     <title>Document</title>
-
 </head>
-
 <body>
-
-<header class="inicio">
-    <div class="div">
-
-           <a class="icone-inicio" href="#inicio" aria-label="Início">
-           <span class="material-symbols-outlined" aria-hidden="true">home</span>
-           </a>
-
-    </div>
-
-    <div class="contatos" aria-label="Contato">
-
-        <div class="contato">
-
-            <a class="gmail" href="https://mail.google.com/mail/?view=cm&to=davifsilva133@gmail.com">
-            <span class="material-symbols-outlined" aria-hidden="true">mail</span>
-            </a>
-
-        </div>
-
-        <div class="contato">
-
-            <a class="tel" href="https://wa.me/557791129375">
-            <span class="material-symbols-outlined" aria-hidden="true">call</span>
-            </a>
-
-        </div>
-    </div>
-</header>
-
-<div class="Nome" id="inicio">
-
-    <h1 id="Davi" class="Davi" onmouseenter="neme()" onmouseleave="nomo()">Davi Silva</h1>
-
-</div>
-
-    <h2 class="p">Sobre Mim</h2>
-    <p>Sou uma pessoa curiosa e interessada em tecnologia. Gosto de aprender programação e entender como sites e aplicativos funcionam. Também gosto de experimentar ideias usando HTML, CSS e JavaScript.</p>
-       <h2 class="pp">Tecnologias</h2>
-    <div class="tecnologias">
     
-        <div class="tecnologia">
-            <img src="https://cdn.simpleicons.org/html5/E34F26?viewbox=auto" alt="Logo HTML5" width="44" height="44">
-            <span>HTML</span>
+    <header>
+        <div class="hae">
+          <span>Davi Silva</span>
+          <nav class="header-links" aria-label="Links">
+            <a href="https://github.com/davifsilva133-bot" class="header">GitHub</a>
+            <a href="https://wa.me/5577991129375" class="header">Contato</a>
+          </nav>
         </div>
-        <div class="tecnologia">
-            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" alt="Logo clássico CSS3" width="44" height="44">
-            <span>CSS</span>
+    </header>
+    <div class="inicio">
+        
+        <div class="inicio-texto">
+              <p class="nomezinho"> Portfolio - 2026</p>
+            <h1 class="nome">Ideias Que Viram<br>Impacto</h1>
+            <p>Olá, sou Davi — e estou aprendendo Full Stack.<br>Transformo boas ideias em projetos claros,<br>úteis e cheios de personalidade.</p>
+            <a href="#projetos" class="btn">Ver Projeto</a>
+            <a href="#sobre" class="btn2">Sobre</a>
         </div>
-        <div class="tecnologia">
-            <img src="https://cdn.simpleicons.org/javascript/F7DF1E?viewbox=auto" alt="Logo JavaScript" width="44" height="44">
-            <span>JavaScript</span>
+        <div class="inicio-foto-wrap">
+            <img src="imagem.jpg" class="img-pessoal" alt="Foto de Davi">
         </div>
     </div>
-    <div class="tecnologias">
-        <div class="tecnologia certificado" onmouseenter="mostraimg()"
-        onmouseleave="esconderimg()">
-            <span>Certificado</span>
-             <img src="certificado_melhorado.png" class="img">
+    <div class="projetos" id="projetos">
+        <p class="nomezinh">primeiros - projetos</p>
+        <h1 class="prj">
+            Projetos em destaque.
+        </h1>
+        <div class="print">
+            <img src="projeto-inicio.png" alt="Prévia da página inicial do portfólio" loading="lazy" width="967" height="480">
         </div>
-    </div>
-    <script src="script.js"></script>
-</body>
 
+        <div class="print">
+            <img src="projeto-sobre.png" alt="Prévia da seção sobre do portfólio" loading="lazy" width="677" height="480">
+        </div>
+
+    </div>
+    <section class="sobremim" id="sobre" aria-labelledby="titulo-sobre">
+        <div class="sobre-titulo">
+            <p class="sobre-etiqueta">SOBRE</p>
+            <h1 class="sobre" id="titulo-sobre">Um pouco<br>sobre mim.</h1>
+        </div>
+        <div class="sobre-conteudo">
+            <p class="sobre-texto">
+                Minha trajetória na programação começou pela curiosidade e pelo interesse em tecnologia. Atualmente, foco meus estudos em HTML, CSS e JavaScript. Minha abordagem combina estrutura, design e lógica: utilizo HTML para organizar, CSS para estilizar e JavaScript para criar interatividade. Busco aprender na prática, desenvolver projetos e aprimorar minhas habilidades constantemente, transformando ideias em experiências digitais funcionais e criativas.
+            </p>
+        </div>
+    </section>
+</body>
 </html>
